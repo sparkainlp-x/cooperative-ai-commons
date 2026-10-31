@@ -31,6 +31,10 @@ Proposed initial pilots:
 
 Sparky is available as an optional shared global avatar. Local communities may adopt Sparky, adapt a local companion, or create a fully local persona. Cultural material requires local authorization, attribution and withdrawal rights.
 
+## Tourism and creator-led experiences
+
+Proposed disability-led creator pathway: NFC-enabled visitor experiences, physics-themed goods, mascots and avatars for local events, crystal-themed collaborative workshops, and a locally co-created web series showcasing the town with the aim of attracting visitors. Workshops could include accurately described visual displays, sound-frequency design, and an optional guided-meditation element as creative/experiential programming; no therapeutic, healing, or measured wellbeing effects are claimed. The proposal includes paid creator participation. Cultural material requires explicit local authorization, attribution, and a withdrawal right. These activities are not yet established as deployed programs, jobs, revenue, visitor outcomes, or wellbeing effects; any pilot would evaluate accessibility, compensation, visitor experience, and operating costs independently.
+
 ## Scientific boundary
 
 This is a proposal and governance framework.
