@@ -1,0 +1,45 @@
+{
+  "title": "Cooperative AI Commons: A Disability-Led Four-Country Pilot for Human-Centred AI",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Cooperative AI Commons is a proposed disability-led governance and pilot framework for community-based, human-centred AI. It combines accessible AI literacy, cooperative learning, culturally authorized avatar personas, holographic and conventional-display experiences, paid participation for disabled creators, and independent evaluation. The framework proposes pilots in Canada, France, Morocco and England, with Sparky available as an optional shared global avatar alongside locally co-designed characters. This record is a proposal and governance framework, not a validated safety, medical, financial or child-safeguarding system. Holographic displays, avatars, OES-style instrumentation and sound experiences are proposed for evaluation; their educational, wellbeing and economic effects must be measured independently.",
+  "creators": [
+    {
+      "name": "Brisson, Jean-François",
+      "affiliation": "Spark AI NLP / Fredericton Holograms",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "keywords": [
+    "AI literacy",
+    "cooperative learning",
+    "disability-led innovation",
+    "AI avatars",
+    "holographic displays",
+    "community governance",
+    "responsible AI",
+    "inclusive economy",
+    "accessibility",
+    "cultural co-design"
+  ],
+  "license": "CC-BY-4.0",
+  "version": "v1.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://sparkainlpx.xyz",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://frederictonholograms.com",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    }
+  ]
+}
