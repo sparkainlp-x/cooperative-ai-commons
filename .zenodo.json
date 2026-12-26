@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>Like a friendly house where every town learns AI safely. Spark AI Matrix country prototype: safe AI learning, culturally co-designed holographic personas and AI Community Centres. Proposal with synthetic illustrations, not a forecast. Classical toy. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "classical toy",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/cooperative-ai-commons",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Cooperative ai commons (classical toy, synthetic)",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "CC-BY-4.0"
+}
